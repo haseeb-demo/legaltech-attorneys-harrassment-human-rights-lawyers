@@ -1,0 +1,9 @@
+# /LegalTech Attorneys (Harrassment & Human Rights Lawyers)/
+
+Canonical Origin: https://haseeb-demo.github.io/legaltech-attorneys-harrassment-human-rights-lawyers
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/legaltech-attorneys-harrassment-human-rights-lawyers/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/legaltech-attorneys-harrassment-human-rights-lawyers/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/legaltech-attorneys-harrassment-human-rights-lawyers/robots.txt): Crawler rules and permissions.
